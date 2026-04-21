@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+html{
+  box-sizing: border-box;
+  
+}
+
+a{
+    text-decoration: none;
+    color:#73351F;
+    font-weight: bold;
+    font-size: 27px;
+}
+
+h1{
+    color:#F2D6B3;
+    font-size: 40px;
+}
+
+body{
+    background-color: #F2D6B3;
+}
+
+.containerH{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.containerH img{
+    width: 250px;
+    border-radius: 50%;
+}
+
+nav{
+    display: flex;
+    gap: 100px;
+    margin-top:15px;
+}
+
+.Hero{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    background-image: url("../img/imagenFondo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 800px;
+}
+
+.botonh{
+    padding: 10px;
+    width: 250px;
+    border:solid 5px #325A73;
+    border-radius: 15px;
+    margin:20px;
+    background-color:#A69586;
+    color:#325A73;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.gallets{
+    display:flex;
+    justify-content: space-evenly;
+    background-color:#A69586;
+}
+
+.containerG{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+    gap:20px;
+    background-color: #325A73;
+    border-radius: 15px;
+}
+
+.containerG img{
+    width: 300px;
+    border-radius: 15px;
+
+}
+
+.containerG h2{
+    font-size: 28px;
+    padding: 20px;
+    color: #F2D6B3;
+    font-weight: bolder;
+}
+
+.botons1{
+    padding: 5px;
+    width: 200px;
+    border:solid 5px #73351F;
+    border-radius: 15px;
+    margin:20px;
+    background-color:#A69586;
+    color:#73351F;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.logos{
+    display:flex;
+    justify-content: space-evenly;
+    height: 200px;
+    padding:100px 0;
+    background: #325A73;
+    background: radial-gradient(circle, rgba(50, 90, 115, 1) 2%, rgba(113, 122, 125, 1) 43%, rgba(166, 149, 134, 1) 70%, rgba(242, 214, 179, 1) 100%);
+}
+
+.logos img{
+    width: 300px;
+    border-radius: 15px;
+}
+
+footer{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+}
+
+footer p{
+    color:white;
+    font-size: 20px;
+    font-weight:vold;
+}
+
+
+
+
