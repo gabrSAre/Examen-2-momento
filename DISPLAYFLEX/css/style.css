@@ -1,0 +1,56 @@
+/*resetear los estilos de la página*/
+
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/*Estilos generales de la página*/
+body{
+    background-color: aquamarine;
+}
+
+a{
+    text-decoration: none;
+}
+
+.container{
+    width: 90%;
+    max-width:1200px;
+    margin: 0 auto;
+}
+
+
+/*Estilos del header*/
+
+header{
+    background-color: black;
+    color:white;
+    padding: 20px 0;
+}
+
+
+.nav{
+    display: flex;
+    justify-content:space-between;
+
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight: bold;
+}
+
+.nav-link{
+    display: flex;
+    gap:20px;
+}
+
+.nav-link a{
+    color:white;
+}
+
+

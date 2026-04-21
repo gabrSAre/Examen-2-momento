@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <style>
+
+        body{
+            background-color: rgb(127, 127, 218);
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .plataforma{
+            width: 700px;
+            background-color: greenyellow ;
+            margin:auto;
+            margin-bottom: 15px;
+            padding: 15px;
+            border: 5px solid rgb(22, 157, 22);
+            border-radius: 15px;
+             box-shadow: 3px 5px 4px rgb(15, 161, 78);
+        }
+         .plataforma h1{
+            font-size: 38px;
+            color: green;
+            text-align: center;
+         }
+
+         form .form1 label{
+            font-size: 20px;
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+         }
+
+         form .form1 input{
+             width: 90%;
+            padding: 15px;
+            margin-bottom: 15px;
+            font-size: 18px;
+            border:1px solid rgb(24, 180, 107);
+            border-radius: 9px;
+         }
+
+        form p{
+            text-align: center;
+           color: green;
+        }
+
+        .comentarios{
+            width:700px;
+            background-color: white;
+            margin: auto;
+            padding: 15px;
+            border:2px solid blue;
+            border-radius: 15px;
+            box-shadow: 3px 5px 4px rgb(39, 39, 98);
+        }
+
+        h1{
+            text-align: center;
+            color: blue;
+            font-size: 38px;
+        }
+        p{
+           text-align: center;
+           color:blue
+        }
+
+        form .campos label{
+            font-size: 20px;
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            
+        }
+
+        form .campos input{
+            width: 90%;
+            padding: 15px;
+            margin-bottom: 15px;
+            font-size: 18px;
+            border:1px solid blue;
+            border-radius: 9px;
+        }
+
+        form .campos textarea{
+            width: 92%;
+            padding: 10px;
+            font-size:18px;
+            resize: vertical;
+            min-height: 100px;
+           
+        }
+
+        button{
+            width: 90%;
+            background-color: blue;
+            padding:10px;
+            color:white;
+            font-size: 18px;
+            border-radius: 9px;
+            margin-bottom: 9px;
+        }
+
+        form .boton{
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <section class="plataforma">
+            <h1>Formulario de ingreso</h1>
+            <form action="/form" method="post">
+                <div class="form1">
+                    <label for="usuario">Usuario</label>
+                    <input type="text" id="usuario" placeholder="Ingrese su usuario" name="user" required>
+                </div>
+                <div class="form1">
+                    <label for="contraseña">Contraseña</label>
+                    <input type="password" id="contraseña" placeholder="Ingrese su contraseña" name="password" required>
+                </div>
+                <p>¿Olvidaste tu contraseña?</p>
+            </form>
+        </section>
+
+        <section class="comentarios">
+            <h1>¡Contactenos!</h1>
+            <p><strong>¿Tienes alguna pregunta o inquietud?</strong>, completa este formulario
+                y nos pondrémos en contacto <u>lo más pronto posible.</u>
+            </p>
+
+            <form action="/env" method="post">
+
+                <div class="campos">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Digite su nombre" required>
+                </div>
+                <div class="campos">
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" name="email" placeholder="Digite su correo" required>
+                </div>
+                 <div class="campos">
+                    <label for="tel">Teléfono</label>
+                    <input type="tel" id="tel" name="tel" placeholder="Digite su número de Teléfono celular" required>
+                </div>
+                <div class="campos">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea name="mensaje" id="mensaje" placeholder="Escriba su mensaje" required></textarea>
+                </div>
+                <div class="boton">
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpiar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
